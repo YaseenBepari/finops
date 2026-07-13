@@ -1,0 +1,7 @@
+{
+  "log_level": "INFO",
+  "database": {
+    "dsn": "postgresql://finops:finops@localhost:5432/finops",
+    "batch_size": 500
+  }
+}

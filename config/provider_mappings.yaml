@@ -1,0 +1,38 @@
+{
+  "AWS_CUR": {
+    "account_id": "line_item_usage_account_id",
+    "account_name": "line_item_usage_account_name",
+    "usage_start_time": "line_item_usage_start_date",
+    "usage_end_time": "line_item_usage_end_date",
+    "service_name": "product_product_name",
+    "service_category": "product_product_family",
+    "resource_id": "line_item_resource_id",
+    "region": "product_region",
+    "usage_type": "line_item_usage_type",
+    "operation": "line_item_operation",
+    "usage_quantity": "line_item_usage_amount",
+    "usage_unit": "pricing_unit",
+    "cost_amount": "line_item_unblended_cost",
+    "currency_code": "pricing_currency",
+    "cost_type": "line_item_line_item_type",
+    "pricing_model": "pricing_term",
+    "team_name": "resource_tags_user_team",
+    "application_name": "resource_tags_user_application",
+    "environment": "resource_tags_user_environment"
+  },
+  "CLOUDHEALTH": {
+    "account_id": "account_id",
+    "usage_start_time": "usage_date",
+    "service_name": "service_name",
+    "resource_id": "resource_id",
+    "resource_name": "resource_name",
+    "region": "region",
+    "usage_quantity": "usage_quantity",
+    "usage_unit": "usage_unit",
+    "cost_amount": "cost",
+    "currency_code": "currency",
+    "team_name": "team",
+    "application_name": "application",
+    "environment": "environment"
+  }
+}

@@ -1,0 +1,21 @@
+# Core
+fastapi>=0.104.0
+uvicorn>=0.23.0
+
+# Database
+sqlalchemy>=2.0.20
+
+# Pydantic (DTOs + Settings)
+pydantic>=2.5.0
+pydantic-settings>=2.0.0
+
+# Logging
+python-json-logger>=2.0.7
+
+# Utilities
+python-dotenv>=1.0.0
+python-multipart>=0.0.6
+
+# Dev/Test
+pytest>=7.4.0
+httpx>=0.25.0

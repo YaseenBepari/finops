@@ -1,0 +1,5 @@
+{
+  "required_fields": ["account_id", "usage_date", "service_name", "cost_amount", "currency_code"],
+  "supported_currencies": ["USD", "INR", "EUR", "GBP"],
+  "environments": ["Production", "Staging", "Development", "Test", "Sandbox", "Shared", "Unknown"]
+}
